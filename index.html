@@ -63,42 +63,18 @@ body{background:#080808}header{padding:9px 3%;gap:16px;position:relative;z-index
 </script>
 <script>
 document.getElementById('robot-play').addEventListener('click',function(){
+ if(!window.confirm('Playing this video loads YouTube, which may process your data. Allow YouTube and play?'))return;
  var box=document.getElementById('robot-video');
- if(box.querySelector('iframe'))return;
- var notice=document.createElement('div');
- notice.style.cssText='padding:16px;background:#111;color:white;text-align:center';
- notice.textContent='Playing this video loads YouTube, which may process your data. ';
- var play=document.createElement('button');play.type='button';play.textContent='Allow YouTube and play';play.style.cssText='background:#ffda00;color:#111;border:0;padding:10px;cursor:pointer';
- var cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.style.cssText='margin:8px;padding:10px;cursor:pointer';
- notice.append(play,cancel);this.hidden=true;box.appendChild(notice);
- var original=this;
- cancel.onclick=function(){notice.remove();original.hidden=false;original.focus();};
- play.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/bYV36on6Jes?autoplay=1&playsinline=1';f.title='Blaky vs Robot Vacuum';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;height:100%;min-height:220px;border:0;aspect-ratio:9/16';box.replaceChildren(f);box.style.height='auto';box.style.aspectRatio='9/16';};
+ var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/bYV36on6Jes?autoplay=1&playsinline=1';f.title='Blaky vs Robot Vacuum';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;height:100%;border:0';box.replaceChildren(f);box.style.cssText='width:100%;max-width:320px;height:auto;aspect-ratio:9/16;margin:auto;overflow:hidden';
 });
 document.getElementById('gta-play').addEventListener('click',function(){
+ if(!window.confirm('Playing this video loads YouTube, which may process your data. Allow YouTube and play?'))return;
  var box=document.getElementById('gta-video');
- if(box.querySelector('iframe'))return;
- var notice=document.createElement('div');
- notice.style.cssText='padding:16px;background:#111;color:white;text-align:center';
- notice.textContent='Playing this video loads YouTube, which may process your data. ';
- var play=document.createElement('button');play.type='button';play.textContent='Allow YouTube and play';play.style.cssText='background:#ffda00;color:#111;border:0;padding:10px;cursor:pointer';
- var cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.style.cssText='margin:8px;padding:10px;cursor:pointer';
- notice.append(play,cancel);this.hidden=true;box.appendChild(notice);
- var original=this;
- cancel.onclick=function(){notice.remove();original.hidden=false;original.focus();};
- play.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/iY4qI_llsCI?autoplay=1&playsinline=1';f.title='Blaky plays GTA 6';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;height:100%;min-height:220px;border:0;aspect-ratio:9/16';box.replaceChildren(f);box.style.height='auto';box.style.aspectRatio='9/16';};
+ var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/iY4qI_llsCI?autoplay=1&playsinline=1';f.title='Blaky plays GTA 6';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;height:100%;border:0';box.replaceChildren(f);box.style.cssText='width:100%;max-width:320px;height:auto;aspect-ratio:9/16;margin:auto;overflow:hidden';
 });
 document.getElementById('skate-play').addEventListener('click',function(){
+ if(!window.confirm('Playing this video loads YouTube, which may process your data. Allow YouTube and play?'))return;
  var box=document.getElementById('skate-video');
- if(box.querySelector('iframe'))return;
- var notice=document.createElement('div');
- notice.style.cssText='padding:16px;background:#111;color:white;text-align:center';
- notice.textContent='Playing this video loads YouTube, which may process your data. ';
- var play=document.createElement('button');play.type='button';play.textContent='Allow YouTube and play';play.style.cssText='background:#ffda00;color:#111;border:0;padding:10px;cursor:pointer';
- var cancel=document.createElement('button');cancel.type='button';cancel.textContent='Cancel';cancel.style.cssText='margin:8px;padding:10px;cursor:pointer';
- notice.append(play,cancel);this.hidden=true;box.appendChild(notice);
- var original=this;
- cancel.onclick=function(){notice.remove();original.hidden=false;original.focus();};
- play.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/pwYmOn8ZfjQ?autoplay=1&playsinline=1';f.title='Skateboard Mayhem';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;height:100%;min-height:220px;border:0;aspect-ratio:9/16';box.replaceChildren(f);box.style.height='auto';box.style.aspectRatio='9/16';};
+ var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/pwYmOn8ZfjQ?autoplay=1&playsinline=1';f.title='Skateboard Mayhem';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;height:100%;border:0';box.replaceChildren(f);box.style.cssText='width:100%;max-width:320px;height:auto;aspect-ratio:9/16;margin:auto;overflow:hidden';
 });
 </script></body></html>
